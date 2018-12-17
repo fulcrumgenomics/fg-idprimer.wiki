@@ -51,13 +51,13 @@ Finally, ungapped alignment will be performed on the primer match, rejecting a p
 #### 2. Using ungapped alignment search
 
 The 5' end of the read is aligned against all possible primer sequences (ungapped alignment) and a match is triggered if the alignment is sufficient quality.
-Please see the usage for setting alignment scoring parameters.
+Please see the usage for setting alignment scoring parameters as well as for specifying a custom scoring matrix.
 
 #### 3. Using gapped alignment search
 
 The start of the read is aligned against all possible primer sequences (gapped, semi-global/glocal alignment) and a match is triggered if the alignment is of sufficient quality.
 The full length of the primer is aligned to the sub-sequence of equal length starting at the 5' end of the read.
-Please see the usage for setting alignment scoring parameters.
+Please see the usage for setting alignment scoring parameters as well as for specifying a custom scoring matrix.
 
 #### Speeding Up Ungapped and Gapped Alignment
 
