@@ -89,6 +89,7 @@ Since semi-global/glocal gapped alignment is performed, the full primer sequence
 
 The `--three-prime` option can be used to also search the 3' end of every read for a primer sequence, for example if there are short amplicons and so we expect primers to be found on the 5' and 3' ends of the read.
 
-If the read itself has a primer match on the 5' end, then the matching primer in the primer pair is compared (i.e. primers with the opposite strand withe same primer pair identifier). 
-Additionally, the 5' primer match for the mate (if found) is also compared.
-If neither yields a primer, then all possible primer sequences are compared.
+The primer(s) against which to match are determined as follows:
+* 1. If present, use primer match found on the 5' end of the mate
+* 2. Otherwise, if the 5' primer for the current read is found, use the pair(s) for that primer
+* 3. Otherwise, use all primers
